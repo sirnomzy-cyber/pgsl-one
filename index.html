@@ -1,0 +1,2656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Priziangori Global Services Limited — Leading oil and gas service company in Port Harcourt, Rivers State, Nigeria. Integrated solutions in oilfield services, waste management, logistics, engineering, and hospitality.">
+    <meta name="keywords" content="oil and gas services Nigeria, oilfield equipment supply Port Harcourt, petroleum product suppliers, LPG distribution Rivers State, waste management Port Harcourt, oil spill cleanup Nigeria, haulage companies Port Harcourt, engineering services Port Harcourt">
+    <meta name="author" content="Priziangori Global Services Limited">
+    <meta property="og:title" content="Priziangori Global Services Limited — Innovating Oil & Gas, Environmental & Hospitality Solutions">
+    <meta property="og:description" content="Your trusted partner in industrial, environmental, and hospitality services across Nigeria.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0a0e14">
+    <title>Priziangori Global Services Limited | Oil & Gas, Environment & Hospitality</title>
+    <style>
+        /* ==============================================
+             CSS CUSTOM PROPERTIES & DESIGN TOKENS
+             ============================================== */
+        :root {
+            --bg-deep: #080c12;
+            --bg-primary: #0d1117;
+            --bg-secondary: #11161d;
+            --bg-card: #161c26;
+            --bg-card-hover: #1a2130;
+            --bg-glass: rgba(22, 28, 38, 0.7);
+            --bg-glass-border: rgba(255, 255, 255, 0.06);
+            --gold: #c8a45c;
+            --gold-light: #d4b76e;
+            --gold-dark: #a88338;
+            --gold-glow: rgba(200, 164, 92, 0.15);
+            --gold-glow-strong: rgba(200, 164, 92, 0.3);
+            --text-primary: #f0efe8;
+            --text-secondary: #b8b5aa;
+            --text-muted: #706e64;
+            --text-dark: #3a3832;
+            --white: #ffffff;
+            --accent-navy: #1a2740;
+            --success: #3ea87a;
+            --radius-sm: 8px;
+            --radius-md: 14px;
+            --radius-lg: 20px;
+            --radius-xl: 28px;
+            --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+            --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.4);
+            --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
+            --shadow-gold: 0 4px 24px rgba(200, 164, 92, 0.12);
+            --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-base: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+            --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-display: 'Georgia', 'Times New Roman', serif;
+            --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --max-width: 1280px;
+            --nav-height: 80px;
+        }
+
+        /* ==============================================
+             RESET & BASE STYLES
+             ============================================== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-deep);
+            color: var(--text-primary);
+            line-height: 1.7;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* Subtle blueprint background pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(ellipse at 20% 20%, rgba(200, 164, 92, 0.04) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 60%, rgba(30, 60, 100, 0.06) 0%, transparent 60%),
+                radial-gradient(ellipse at 50% 90%, rgba(200, 164, 92, 0.03) 0%, transparent 50%);
+            background-size: 100% 100%;
+        }
+
+        /* Grid pattern overlay */
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0.015;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.3) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.3) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 40px;
+            position: relative;
+            z-index: 1;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-display);
+            font-weight: 700;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+        }
+
+        a { text-decoration: none; color: inherit; }
+
+        ul { list-style: none; }
+
+        img { max-width: 100%; height: auto; display: block; }
+
+        button { cursor: pointer; border: none; font-family: inherit; }
+
+        section { position: relative; z-index: 1; padding: 120px 0; }
+
+        /* ==============================================
+             TYPOGRAPHY UTILITIES
+             ============================================== */
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .eyebrow::before {
+            content: '';
+            width: 32px;
+            height: 1.5px;
+            background: var(--gold);
+        }
+
+        .section-label {
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .section-heading {
+            text-align: center;
+            font-size: clamp(2.2rem, 4vw, 3.4rem);
+            color: var(--white);
+            margin-bottom: 16px;
+            letter-spacing: -0.03em;
+        }
+
+        .section-subheading {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto 60px;
+            line-height: 1.7;
+        }
+
+        .gold-text { color: var(--gold); }
+
+        /* ==============================================
+             BUTTONS
+             ============================================== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 32px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 0.02em;
+            border-radius: 50px;
+            transition: all var(--transition-base);
+            position: relative;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            color: #1a1a1a;
+            box-shadow: 0 4px 24px var(--gold-glow);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 36px var(--gold-glow-strong);
+        }
+
+        .btn-outline {
+            border: 1.5px solid rgba(255,255,255,0.2);
+            color: var(--white);
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: rgba(200, 164, 92, 0.05);
+        }
+
+        .btn-arrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--gold);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: gap var(--transition-fast);
+        }
+
+        .btn-arrow:hover { gap: 14px; }
+
+        .btn-arrow svg {
+            transition: transform var(--transition-fast);
+        }
+
+        .btn-arrow:hover svg {
+            transform: translateX(4px);
+        }
+
+        /* ==============================================
+             NAVIGATION
+             ============================================== */
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            height: var(--nav-height);
+            transition: all var(--transition-base);
+            padding: 0 40px;
+        }
+
+        .nav.scrolled {
+            background: rgba(8, 12, 18, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            box-shadow: 0 4px 30px rgba(0,0,0,0.5);
+        }
+
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-display);
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--white);
+            letter-spacing: -0.01em;
+        }
+
+        .nav-logo-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 1.1rem;
+            color: #1a1a1a;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 36px;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color var(--transition-fast);
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--gold);
+            transition: width var(--transition-base);
+        }
+
+        .nav-links a:hover { color: var(--white); }
+        .nav-links a:hover::after { width: 100%; }
+
+        .nav-cta {
+            padding: 10px 22px;
+            font-size: 0.85rem;
+        }
+
+        .nav-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 4px;
+            z-index: 1001;
+        }
+
+        .nav-toggle span {
+            display: block;
+            width: 26px;
+            height: 2px;
+            background: var(--white);
+            transition: all var(--transition-fast);
+            border-radius: 2px;
+        }
+
+        .nav-toggle.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+        .nav-toggle.active span:nth-child(2) { opacity: 0; }
+        .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+        /* ==============================================
+             HERO SECTION
+             ============================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: var(--nav-height);
+            overflow: hidden;
+        }
+
+        .hero .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-headline {
+            font-size: clamp(2.8rem, 5vw, 4rem);
+            color: var(--white);
+            margin-bottom: 28px;
+            line-height: 1.1;
+        }
+
+        .hero-headline .gold-line {
+            color: var(--gold);
+        }
+
+        .hero-subheadline {
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            max-width: 480px;
+            line-height: 1.7;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+
+        .hero-trust {
+            display: flex;
+            gap: 28px;
+            flex-wrap: wrap;
+        }
+
+        .hero-trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        .hero-trust-item .check {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: rgba(62, 168, 122, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--success);
+            font-size: 0.7rem;
+            flex-shrink: 0;
+        }
+
+        .hero-visual {
+            position: relative;
+            height: 600px;
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            border-radius: var(--radius-xl);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .hero-image-wrapper:hover img {
+            transform: scale(1.04);
+        }
+
+        .hero-image-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 50%, rgba(8,12,18,0.4) 100%);
+            pointer-events: none;
+        }
+
+        /* Floating metric cards */
+        .hero-floating-cards {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: var(--bg-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-md);
+            padding: 16px 22px;
+            box-shadow: var(--shadow-md);
+            animation: float 4s ease-in-out infinite;
+            pointer-events: auto;
+        }
+
+        .floating-card:nth-child(1) { top: 8%; left: -30px; animation-delay: 0s; }
+        .floating-card:nth-child(2) { top: 35%; right: -40px; animation-delay: 0.8s; }
+        .floating-card:nth-child(3) { bottom: 12%; left: -20px; animation-delay: 1.6s; }
+
+        .floating-card .fc-number {
+            font-family: var(--font-display);
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1;
+        }
+
+        .floating-card .fc-label {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            margin-top: 2px;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        /* ==============================================
+             SECTION: COMPANY OVERVIEW
+             ============================================== */
+        .overview-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .overview-images {
+            position: relative;
+            height: 520px;
+        }
+
+        .overview-img-main {
+            position: absolute;
+            width: 70%;
+            height: 360px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            top: 0;
+            left: 0;
+            z-index: 2;
+            border: 1px solid rgba(255,255,255,0.08);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .overview-img-main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overview-img-secondary {
+            position: absolute;
+            width: 60%;
+            height: 280px;
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            bottom: 0;
+            right: 0;
+            z-index: 3;
+            border: 1px solid rgba(255,255,255,0.08);
+            box-shadow: var(--shadow-md);
+        }
+
+        .overview-img-secondary img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .overview-content h2 {
+            font-size: clamp(1.8rem, 3vw, 2.5rem);
+            margin-bottom: 20px;
+        }
+
+        .overview-content .desc {
+            color: var(--text-secondary);
+            margin-bottom: 36px;
+            line-height: 1.8;
+            font-size: 1.05rem;
+        }
+
+        .pillars {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .pillar-item {
+            padding: 20px;
+            background: var(--bg-card);
+            border-radius: var(--radius-md);
+            border: 1px solid rgba(255,255,255,0.04);
+            transition: all var(--transition-base);
+        }
+
+        .pillar-item:hover {
+            background: var(--bg-card-hover);
+            border-color: rgba(200, 164, 92, 0.2);
+            transform: translateY(-3px);
+        }
+
+        .pillar-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: var(--radius-sm);
+            background: linear-gradient(135deg, rgba(200,164,92,0.15), rgba(200,164,92,0.05));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 14px;
+            color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        .pillar-item h4 {
+            font-size: 0.95rem;
+            margin-bottom: 6px;
+            color: var(--white);
+        }
+
+        .pillar-item p {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* ==============================================
+             SECTION: SERVICES
+             ============================================== */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--bg-glass);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--bg-glass-border);
+            border-radius: var(--radius-lg);
+            padding: 36px 30px;
+            transition: all var(--transition-base);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+
+        .service-card:hover::before { opacity: 1; }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(200, 164, 92, 0.2);
+            box-shadow: var(--shadow-gold);
+            background: var(--bg-card-hover);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: var(--radius-md);
+            background: linear-gradient(135deg, rgba(200,164,92,0.2), rgba(200,164,92,0.05));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            font-size: 1.6rem;
+            color: var(--gold);
+            transition: all var(--transition-base);
+        }
+
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #1a1a1a;
+        }
+
+        .service-card h3 {
+            font-size: 1.15rem;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
+
+        .service-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        /* ==============================================
+             SECTION: WHY CHOOSE US
+             ============================================== */
+        .why-us {
+            background: var(--bg-primary);
+            position: relative;
+        }
+
+        .why-us::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(ellipse at center, rgba(200,164,92,0.04) 0%, transparent 70%);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .feature-block {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.04);
+            border-radius: var(--radius-lg);
+            padding: 32px 28px;
+            transition: all var(--transition-base);
+            text-align: center;
+        }
+
+        .feature-block:hover {
+            border-color: rgba(200,164,92,0.25);
+            background: var(--bg-card-hover);
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .feature-icon {
+            width: 56px;
+            height: 56px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            background: rgba(200,164,92,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            color: var(--gold);
+        }
+
+        .feature-block h4 {
+            font-size: 1rem;
+            margin-bottom: 8px;
+            color: var(--white);
+        }
+
+        .feature-block p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* ==============================================
+             SECTION: FEATURED PROJECTS
+             ============================================== */
+        .project-filters {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 40px;
+        }
+
+        .filter-btn {
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--text-muted);
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.06);
+            transition: all var(--transition-fast);
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--gold);
+            color: #1a1a1a;
+            border-color: var(--gold);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        .project-card {
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            cursor: pointer;
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.06);
+            transition: all var(--transition-base);
+        }
+
+        .project-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(200,164,92,0.2);
+        }
+
+        .project-img-wrapper {
+            position: relative;
+            height: 240px;
+            overflow: hidden;
+        }
+
+        .project-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .project-card:hover .project-img-wrapper img {
+            transform: scale(1.08);
+        }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 40%, rgba(8,12,18,0.9) 100%);
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+            opacity: 0;
+            transition: opacity var(--transition-base);
+        }
+
+        .project-card:hover .project-overlay { opacity: 1; }
+
+        .project-overlay-content {
+            display: flex;
+            gap: 12px;
+        }
+
+        .project-overlay-content .view-link {
+            padding: 10px 18px;
+            background: var(--gold);
+            color: #1a1a1a;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.8rem;
+        }
+
+        .project-info {
+            padding: 20px;
+        }
+
+        .project-category {
+            font-size: 0.75rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .project-info h3 {
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+            color: var(--white);
+        }
+
+        .project-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        /* ==============================================
+             SECTION: STATISTICS
+             ============================================== */
+        .stats-section {
+            background: var(--bg-deep);
+            position: relative;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-family: var(--font-display);
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 700;
+            color: var(--gold);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        /* ==============================================
+             SECTION: PROCESS
+             ============================================== */
+        .process {
+            background: var(--bg-primary);
+        }
+
+        .process-timeline {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            top: 30px;
+            left: 49.5%;
+            width: 1px;
+            height: calc(100% - 60px);
+            background: linear-gradient(180deg, var(--gold), rgba(200,164,92,0.2), var(--gold));
+        }
+
+        .process-step {
+            display: grid;
+            grid-template-columns: 1fr 60px 1fr;
+            align-items: flex-start;
+            gap: 30px;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .process-step:last-child { margin-bottom: 0; }
+
+        .process-step:nth-child(even) .process-content {
+            order: 3;
+            text-align: left;
+        }
+
+        .process-step:nth-child(odd) .process-content {
+            order: 1;
+            text-align: right;
+        }
+
+        .process-step .process-content {
+            padding-top: 16px;
+        }
+
+        .process-step-number {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--bg-card);
+            border: 2px solid var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--gold);
+            order: 2;
+            z-index: 2;
+            flex-shrink: 0;
+            transition: all var(--transition-base);
+        }
+
+        .process-step:hover .process-step-number {
+            background: var(--gold);
+            color: #1a1a1a;
+            box-shadow: 0 0 30px var(--gold-glow-strong);
+        }
+
+        .process-content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+            color: var(--white);
+        }
+
+        .process-content p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        /* ==============================================
+             SECTION: TESTIMONIALS
+             ============================================== */
+        .testimonials {
+            background: var(--bg-deep);
+        }
+
+        .testimonial-carousel {
+            max-width: 750px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .testimonial-track {
+            display: flex;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .testimonial-slide {
+            min-width: 100%;
+            padding: 20px;
+        }
+
+        .testimonial-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: var(--radius-xl);
+            padding: 44px 40px;
+            text-align: center;
+        }
+
+        .testimonial-stars {
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .testimonial-quote {
+            font-size: 1.15rem;
+            color: var(--text-primary);
+            line-height: 1.8;
+            font-style: italic;
+            margin-bottom: 28px;
+        }
+
+        .testimonial-author-img {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 12px;
+            border: 2px solid var(--gold);
+        }
+
+        .testimonial-name {
+            font-weight: 700;
+            color: var(--white);
+            font-size: 0.95rem;
+        }
+
+        .testimonial-company {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.15);
+            border: none;
+            cursor: pointer;
+            transition: all var(--transition-fast);
+        }
+
+        .carousel-dot.active { background: var(--gold); width: 28px; border-radius: 10px; }
+
+        /* ==============================================
+             SECTION: TEAM
+             ============================================== */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .team-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            transition: all var(--transition-base);
+            text-align: center;
+        }
+
+        .team-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-lg);
+            border-color: rgba(200,164,92,0.2);
+        }
+
+        .team-img-wrapper {
+            height: 280px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .team-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .team-card:hover .team-img-wrapper img { transform: scale(1.06); }
+
+        .team-img-wrapper::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 60%, var(--bg-card) 100%);
+        }
+
+        .team-info {
+            padding: 20px 20px 28px;
+            position: relative;
+        }
+
+        .team-info h4 {
+            font-size: 1rem;
+            color: var(--white);
+            margin-bottom: 2px;
+        }
+
+        .team-info .role {
+            font-size: 0.8rem;
+            color: var(--gold);
+            margin-bottom: 14px;
+        }
+
+        .team-social {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-muted);
+            transition: all var(--transition-fast);
+            font-size: 0.9rem;
+        }
+
+        .team-social:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: rgba(200,164,92,0.1);
+        }
+
+        /* ==============================================
+             SECTION: CTA
+             ============================================== */
+        .cta-section {
+            background: var(--bg-primary);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background:
+                radial-gradient(ellipse at 30% 50%, rgba(200,164,92,0.08) 0%, transparent 60%),
+                radial-gradient(ellipse at 70% 50%, rgba(30,60,100,0.1) 0%, transparent 60%);
+        }
+
+        .cta-inner {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            padding: 60px 0;
+        }
+
+        .cta-inner h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+
+        .cta-inner p {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            margin-bottom: 36px;
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ==============================================
+             SECTION: CONTACT
+             ============================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.3fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+        }
+
+        .contact-info > p {
+            color: var(--text-muted);
+            margin-bottom: 32px;
+            line-height: 1.7;
+        }
+
+        .contact-detail {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .contact-detail-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: var(--radius-sm);
+            background: rgba(200,164,92,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--gold);
+            font-size: 1rem;
+        }
+
+        .contact-detail-text h5 {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            font-weight: 500;
+            margin-bottom: 2px;
+        }
+
+        .contact-detail-text span {
+            font-size: 0.95rem;
+            color: var(--text-primary);
+        }
+
+        .contact-form {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: var(--radius-xl);
+            padding: 40px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .form-group { margin-bottom: 16px; }
+
+        .form-group label {
+            display: block;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            margin-bottom: 8px;
+            letter-spacing: 0.03em;
+            text-transform: uppercase;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            background: var(--bg-secondary);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: var(--radius-sm);
+            color: var(--text-primary);
+            font-family: var(--font-body);
+            font-size: 0.9rem;
+            transition: all var(--transition-fast);
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+            box-shadow: 0 0 0 2px var(--gold-glow);
+        }
+
+        .form-group textarea { resize: vertical; min-height: 120px; }
+
+        .form-group select { appearance: none; cursor: pointer; }
+
+        .submit-btn {
+            width: 100%;
+            padding: 16px;
+            background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+            color: #1a1a1a;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            letter-spacing: 0.02em;
+            transition: all var(--transition-base);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn:hover {
+            box-shadow: 0 6px 30px var(--gold-glow-strong);
+            transform: translateY(-2px);
+        }
+
+        .submit-btn.loading {
+            pointer-events: none;
+            opacity: 0.8;
+        }
+
+        .submit-btn .btn-spinner {
+            display: none;
+        }
+
+        .submit-btn.loading .btn-text { visibility: hidden; }
+        .submit-btn.loading .btn-spinner {
+            display: block;
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* ==============================================
+             FOOTER
+             ============================================== */
+        .footer {
+            background: var(--bg-deep);
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding: 80px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr 1.3fr;
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--white);
+            margin-bottom: 24px;
+        }
+
+        .footer-col ul li { margin-bottom: 12px; }
+
+        .footer-col ul li a {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            transition: color var(--transition-fast);
+        }
+
+        .footer-col ul li a:hover { color: var(--gold); }
+
+        .footer-brand p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 1.7;
+            margin-top: 16px;
+            margin-bottom: 20px;
+        }
+
+        .footer-social {
+            display: flex;
+            gap: 12px;
+        }
+
+        .footer-social a {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 1px solid rgba(255,255,255,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            transition: all var(--transition-fast);
+            font-size: 0.9rem;
+        }
+
+        .footer-social a:hover {
+            border-color: var(--gold);
+            color: var(--gold);
+            background: rgba(200,164,92,0.08);
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 8px;
+            margin-top: 16px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 16px;
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 50px;
+            color: var(--text-primary);
+            font-size: 0.85rem;
+            outline: none;
+        }
+
+        .newsletter-form input:focus { border-color: var(--gold); }
+
+        .newsletter-form button {
+            padding: 12px 20px;
+            background: var(--gold);
+            color: #1a1a1a;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            transition: all var(--transition-fast);
+        }
+
+        .newsletter-form button:hover {
+            background: var(--gold-light);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .back-to-top {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition-fast);
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+
+        .back-to-top:hover {
+            background: var(--gold);
+            color: #1a1a1a;
+            border-color: var(--gold);
+        }
+
+        /* ==============================================
+             ANIMATION CLASSES
+             ============================================== */
+        .reveal {
+            opacity: 0;
+            transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.revealed {
+            opacity: 1;
+            transform: none !important;
+        }
+
+        .reveal-up { transform: translateY(50px); }
+        .reveal-left { transform: translateX(-50px); }
+        .reveal-right { transform: translateX(50px); }
+        .reveal-zoom { transform: scale(0.9); }
+
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+        .reveal-delay-5 { transition-delay: 0.5s; }
+
+        /* ==============================================
+             MOBILE NAV
+             ============================================== */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(8,12,18,0.97);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 28px;
+            opacity: 0;
+            pointer-events: none;
+            transition: all var(--transition-base);
+        }
+
+        .mobile-menu.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .mobile-menu a {
+            font-size: 1.3rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+            transition: color var(--transition-fast);
+        }
+
+        .mobile-menu a:hover { color: var(--gold); }
+
+        .mobile-menu .btn-primary { font-size: 0.95rem; margin-top: 8px; }
+
+        /* ==============================================
+             RESPONSIVE STYLES
+             ============================================== */
+        @media (max-width: 1024px) {
+            .hero .container { grid-template-columns: 1fr; gap: 50px; }
+            .hero-visual { height: 400px; }
+            .hero-headline { font-size: 2.4rem; }
+            .overview-grid { grid-template-columns: 1fr; gap: 50px; }
+            .overview-images { height: 400px; }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .features-grid { grid-template-columns: repeat(2, 1fr); }
+            .projects-grid { grid-template-columns: repeat(2, 1fr); }
+            .stats-grid { grid-template-columns: repeat(3, 1fr); }
+            .team-grid { grid-template-columns: repeat(2, 1fr); }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: repeat(3, 1fr); }
+            .floating-card:nth-child(1) { left: 20px; top: 5%; }
+            .floating-card:nth-child(2) { right: 20px; top: 30%; }
+            .floating-card:nth-child(3) { left: 30px; bottom: 8%; }
+            .process-timeline::before { left: 29px; }
+            .process-step { grid-template-columns: 60px 1fr; }
+            .process-step:nth-child(even) .process-content,
+            .process-step:nth-child(odd) .process-content { order: 2; text-align: left; }
+            .process-step-number { order: 1; }
+        }
+
+        @media (max-width: 768px) {
+            .container { padding: 0 24px; }
+            section { padding: 80px 0; }
+            .nav-links { display: none; }
+            .nav-cta { display: none; }
+            .nav-toggle { display: flex; }
+            .hero-headline { font-size: 2rem; }
+            .hero-subheadline { font-size: 1rem; }
+            .hero-visual { height: 320px; }
+            .hero-buttons { flex-direction: column; }
+            .hero-buttons .btn { justify-content: center; }
+            .hero-trust { gap: 16px; }
+            .services-grid { grid-template-columns: 1fr; }
+            .features-grid { grid-template-columns: 1fr; }
+            .projects-grid { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .team-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .form-row { grid-template-columns: 1fr; }
+            .process-timeline::before { left: 29px; }
+            .process-step { grid-template-columns: 60px 1fr; gap: 16px; }
+            .process-step:nth-child(even) .process-content,
+            .process-step:nth-child(odd) .process-content { order: 2; text-align: left; }
+            .process-step-number { order: 1; }
+            .section-heading { font-size: 1.8rem; }
+            .overview-images { height: 300px; }
+            .overview-img-main { width: 75%; height: 240px; }
+            .overview-img-secondary { width: 60%; height: 200px; }
+            .floating-card { padding: 10px 14px; }
+            .floating-card .fc-number { font-size: 1.2rem; }
+            .floating-card .fc-label { font-size: 0.7rem; }
+            .floating-card:nth-child(1) { left: 10px; top: 3%; }
+            .floating-card:nth-child(2) { right: 10px; top: 28%; }
+            .floating-card:nth-child(3) { left: 15px; bottom: 5%; }
+            .contact-form { padding: 24px; }
+            .footer-bottom { flex-direction: column; text-align: center; }
+        }
+
+        @media (max-width: 480px) {
+            .hero-headline { font-size: 1.7rem; }
+            .hero-trust { flex-direction: column; gap: 10px; }
+            .stats-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .project-filters { gap: 6px; }
+            .filter-btn { padding: 8px 14px; font-size: 0.75rem; }
+            .cta-buttons { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ==============================================
+         NAVIGATION
+         ============================================== -->
+    <nav class="nav" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo" aria-label="Priziangori Global Services Limited Home">
+                <img src="PGSL_Logo.svg" alt="PGSL Logo" style="height:44px;width:auto;display:block;">
+            </a>
+            <div class="nav-links">
+                <a href="#overview">About</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#process">Process</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <a href="#contact" class="btn btn-primary nav-cta">Get Started</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <a href="#overview">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary">Get Started</a>
+    </div>
+
+    <!-- ==============================================
+         HERO SECTION
+         ============================================== -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="eyebrow">Your Trusted Partner in Nigeria</span>
+                <h1 class="hero-headline">
+                    Innovating Oil & Gas.<br>
+                    <span class="gold-line">Environmental & Hospitality</span><br>
+                    Solutions in Nigeria.
+                </h1>
+                <p class="hero-subheadline">
+                    Priziangori Global Services Limited delivers integrated solutions across oilfield services, waste management, logistics, engineering, and hospitality — driven by innovation, integrity, and sustainability.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Partner With Us</a>
+                    <a href="#services" class="btn btn-outline">Explore Services</a>
+                </div>
+                <div class="hero-trust">
+                    <div class="hero-trust-item">
+                        <span class="check">✓</span> Port Harcourt Based
+                    </div>
+                    <div class="hero-trust-item">
+                        <span class="check">✓</span> Nationwide Reach
+                    </div>
+                    <div class="hero-trust-item">
+                        <span class="check">✓</span> Sustainability Focused
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=1000&fit=crop&q=85" alt="Premium modern architectural building" loading="eager">
+                </div>
+                <div class="hero-floating-cards">
+                    <div class="floating-card">
+                        <div class="fc-number">6+</div>
+                        <div class="fc-label">Service Sectors</div>
+                    </div>
+                    <div class="floating-card">
+                        <div class="fc-number">PH</div>
+                        <div class="fc-label">Port Harcourt HQ</div>
+                    </div>
+                    <div class="floating-card">
+                        <div class="fc-number">360°</div>
+                        <div class="fc-label">Integrated Solutions</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         COMPANY OVERVIEW
+         ============================================== -->
+    <section class="overview" id="overview">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-images reveal reveal-left">
+                    <div class="overview-img-main">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&h=450&fit=crop&q=85" alt="Large scale construction project" loading="lazy">
+                    </div>
+                    <div class="overview-img-secondary">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=500&h=350&fit=crop&q=85" alt="Engineering team on site" loading="lazy">
+                    </div>
+                </div>
+                <div class="overview-content reveal reveal-right">
+                    <span class="eyebrow">Who We Are</span>
+                    <h2>Building Sustainable Futures <span class="gold-text">In Energy, Environment & Hospitality</span></h2>
+                    <p class="desc">
+                        Priziangori Global Services Limited is a leading oil and gas service company headquartered in Port Harcourt, Rivers State, Nigeria. We offer integrated solutions across oilfield services, waste management, logistics, engineering, and hospitality — tailored to the unique needs of businesses, industries, and communities.
+                        <br><br>
+                        We are driven by innovation, integrity, and sustainability, helping our clients thrive with reliable, high-quality services across the Niger Delta and beyond.
+                    </p>
+                    <div class="pillars">
+                        <div class="pillar-item reveal reveal-up reveal-delay-1">
+                            <div class="pillar-icon">🛢️</div>
+                            <h4>Oil & Gas Expertise</h4>
+                            <p>Top-tier oilfield services, petroleum supply, and LPG distribution</p>
+                        </div>
+                        <div class="pillar-item reveal reveal-up reveal-delay-2">
+                            <div class="pillar-icon">♻️</div>
+                            <h4>Environmental Commitment</h4>
+                            <p>Sustainable waste management, oil spill cleanup, and pollution control</p>
+                        </div>
+                        <div class="pillar-item reveal reveal-up reveal-delay-3">
+                            <div class="pillar-icon">🚛</div>
+                            <h4>Reliable Logistics</h4>
+                            <p>Efficient haulage, procurement, and supply chain management</p>
+                        </div>
+                        <div class="pillar-item reveal reveal-up reveal-delay-4">
+                            <div class="pillar-icon">🏨</div>
+                            <h4>Hospitality Excellence</h4>
+                            <p>Hotel management, shortlets, catering, and food distribution</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         SERVICES
+         ============================================== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-label"><span class="eyebrow">What We Do</span></div>
+            <h2 class="section-heading reveal reveal-up">Our Core Services</h2>
+            <p class="section-subheading reveal reveal-up reveal-delay-1">
+                Comprehensive industrial, environmental, and community-focused services across key sectors in Nigeria.
+            </p>
+            <div class="services-grid">
+                <div class="service-card reveal reveal-up reveal-delay-1">
+                    <div class="service-icon">🛢️</div>
+                    <h3>Oil & Gas Services</h3>
+                    <p>Top-tier oilfield services including petroleum product supply, oil tools and equipment, and LPG / cooking gas distribution across Rivers State.</p>
+                    <span class="btn-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+                <div class="service-card reveal reveal-up reveal-delay-2">
+                    <div class="service-icon">♻️</div>
+                    <h3>Environmental & Waste Management</h3>
+                    <p>Sustainable waste management, oil spill cleanup, pollution control, land reclamation, sand filling, and shore protection across the Niger Delta.</p>
+                    <span class="btn-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+                <div class="service-card reveal reveal-up reveal-delay-3">
+                    <div class="service-icon">🚛</div>
+                    <h3>Logistics, Haulage & Procurement</h3>
+                    <p>Reliable haulage and logistics, supply chain management, equipment leasing, procurement, and manpower supply — delivering safely and on time.</p>
+                    <span class="btn-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+                <div class="service-card reveal reveal-up reveal-delay-1">
+                    <div class="service-icon">🧱</div>
+                    <h3>Engineering & Contracting</h3>
+                    <p>High-quality engineering, surveying, and construction contracting — from land development and infrastructure projects to machinery supply and project management.</p>
+                    <span class="btn-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+                <div class="service-card reveal reveal-up reveal-delay-2">
+                    <div class="service-icon">🌐</div>
+                    <h3>Import, Export & General Trade</h3>
+                    <p>Connecting Nigerian industries to global suppliers as manufacturers' representatives — providing general goods, industrial tools, and oilfield materials nationwide.</p>
+                    <span class="btn-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+                <div class="service-card reveal reveal-up reveal-delay-3">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hospitality & Tourism</h3>
+                    <p>Top-notch hotel and resort management, shortlet apartments, restaurant and catering services, and food processing and distribution in Port Harcourt.</p>
+                    <span class="btn-arrow">Learn More <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         WHY CHOOSE US
+         ============================================== -->
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <div class="section-label"><span class="eyebrow">Our Advantage</span></div>
+            <h2 class="section-heading reveal reveal-up">Why Choose <span class="gold-text">Priziangori Global Services</span></h2>
+            <p class="section-subheading reveal reveal-up reveal-delay-1">
+                One company for oil and gas, environmental, logistics, and hospitality — local expertise with national reach.
+            </p>
+            <div class="features-grid">
+                <div class="feature-block reveal reveal-up reveal-delay-1">
+                    <div class="feature-icon">👷</div>
+                    <h4>Experienced Team</h4>
+                    <p>Skilled professionals in engineering, procurement, oilfield services, and hospitality management — delivering excellence in every engagement.</p>
+                </div>
+                <div class="feature-block reveal reveal-up reveal-delay-2">
+                    <div class="feature-icon">🗂️</div>
+                    <h4>Comprehensive Portfolio</h4>
+                    <p>One company for oil and gas, environmental, logistics, and hospitality solutions — streamlining your supply chain and partnerships.</p>
+                </div>
+                <div class="feature-block reveal reveal-up reveal-delay-3">
+                    <div class="feature-icon">🌱</div>
+                    <h4>Environmental Commitment</h4>
+                    <p>We integrate sustainability into every project — from pollution control and waste recycling to eco-responsible engineering practices.</p>
+                </div>
+                <div class="feature-block reveal reveal-up reveal-delay-1">
+                    <div class="feature-icon">✅</div>
+                    <h4>Quality & Reliability</h4>
+                    <p>Timely project delivery, regulatory compliance, and top-quality standards across all our service lines and client engagements.</p>
+                </div>
+                <div class="feature-block reveal reveal-up reveal-delay-2">
+                    <div class="feature-icon">📍</div>
+                    <h4>Local Expertise</h4>
+                    <p>Headquartered in Port Harcourt with deep roots in the Niger Delta — giving us unmatched insight into the region's industrial landscape.</p>
+                </div>
+                <div class="feature-block reveal reveal-up reveal-delay-3">
+                    <div class="feature-icon">🇳🇬</div>
+                    <h4>National Reach</h4>
+                    <p>Serving corporate clients, government agencies, and local businesses across Rivers State and throughout Nigeria.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         FEATURED PROJECTS
+         ============================================== -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-label"><span class="eyebrow">Our Portfolio</span></div>
+            <h2 class="section-heading reveal reveal-up">Projects That Define <span class="gold-text">Excellence</span></h2>
+            <p class="section-subheading reveal reveal-up reveal-delay-1">
+                A curated selection of landmark projects that showcase our commitment to quality and innovation.
+            </p>
+            <div class="project-filters reveal reveal-up reveal-delay-2">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="industrial">Industrial</button>
+                <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+                <button class="filter-btn" data-filter="government">Government</button>
+                <button class="filter-btn" data-filter="mixed-use">Mixed Use</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card reveal reveal-up reveal-delay-1" data-category="commercial">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=500&h=350&fit=crop&q=85" alt="Lagos Tower Complex" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <span class="view-link">View Project</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Commercial</div>
+                        <h3>Lagos Tower Complex</h3>
+                        <div class="project-meta">
+                            <span>📍 Lagos, Nigeria</span>
+                            <span>₦4.2B</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-up reveal-delay-2" data-category="residential">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=500&h=350&fit=crop&q=85" alt="Victoria Garden Estate" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <span class="view-link">View Project</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Residential</div>
+                        <h3>Victoria Garden Estate</h3>
+                        <div class="project-meta">
+                            <span>📍 Abuja, FCT</span>
+                            <span>₦7.8B</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-up reveal-delay-3" data-category="industrial">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=500&h=350&fit=crop&q=85" alt="Port Harcourt Industrial Park" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <span class="view-link">View Project</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Industrial</div>
+                        <h3>PH Industrial Park</h3>
+                        <div class="project-meta">
+                            <span>📍 Port Harcourt</span>
+                            <span>₦12.5B</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-up reveal-delay-1" data-category="infrastructure">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?w=500&h=350&fit=crop&q=85" alt="Third Mainland Bridge Expansion" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <span class="view-link">View Project</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Infrastructure</div>
+                        <h3>Bridge Infrastructure</h3>
+                        <div class="project-meta">
+                            <span>📍 Lagos, Nigeria</span>
+                            <span>₦18.3B</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-up reveal-delay-2" data-category="government">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?w=500&h=350&fit=crop&q=85" alt="Federal Secretariat Complex" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <span class="view-link">View Project</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Government</div>
+                        <h3>Federal Secretariat</h3>
+                        <div class="project-meta">
+                            <span>📍 Abuja, FCT</span>
+                            <span>₦9.6B</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal reveal-up reveal-delay-3" data-category="mixed-use">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506197603052-3cc9c3a201bd?w=500&h=350&fit=crop&q=85" alt="Ikoyi Mixed-Use Development" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-overlay-content">
+                                <span class="view-link">View Project</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Mixed Use</div>
+                        <h3>Ikoyi Development</h3>
+                        <div class="project-meta">
+                            <span>📍 Lagos, Nigeria</span>
+                            <span>₦22.1B</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         STATISTICS
+         ============================================== -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal reveal-zoom">
+                    <div class="stat-number"><span class="counter" data-target="6">0</span>+</div>
+                    <div class="stat-label">Service Sectors</div>
+                </div>
+                <div class="stat-item reveal reveal-zoom reveal-delay-1">
+                    <div class="stat-number"><span class="counter" data-target="36">0</span></div>
+                    <div class="stat-label">States in Nigeria Served</div>
+                </div>
+                <div class="stat-item reveal reveal-zoom reveal-delay-2">
+                    <div class="stat-number"><span class="counter" data-target="100">0</span>%</div>
+                    <div class="stat-label">Sustainability Focus</div>
+                </div>
+                <div class="stat-item reveal reveal-zoom reveal-delay-3">
+                    <div class="stat-number"><span class="counter" data-target="360">0</span>°</div>
+                    <div class="stat-label">Integrated Solutions</div>
+                </div>
+                <div class="stat-item reveal reveal-zoom reveal-delay-4">
+                    <div class="stat-number">PH</div>
+                    <div class="stat-label">Port Harcourt Headquartered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         PROCESS
+         ============================================== -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-label"><span class="eyebrow">How We Work</span></div>
+            <h2 class="section-heading reveal reveal-up">Our Proven <span class="gold-text">Process</span></h2>
+            <p class="section-subheading reveal reveal-up reveal-delay-1">
+                A structured, transparent workflow that ensures every project is delivered with precision from start to finish.
+            </p>
+            <div class="process-timeline">
+                <div class="process-step reveal reveal-left">
+                    <div class="process-content">
+                        <h4>Consultation</h4>
+                        <p>We begin with a comprehensive consultation to understand your vision, needs, budget, and timeline.</p>
+                    </div>
+                    <div class="process-step-number">01</div>
+                    <div></div>
+                </div>
+                <div class="process-step reveal reveal-right">
+                    <div></div>
+                    <div class="process-step-number">02</div>
+                    <div class="process-content">
+                        <h4>Planning</h4>
+                        <p>Detailed project planning including feasibility studies, resource allocation, and risk assessment.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal reveal-left">
+                    <div class="process-content">
+                        <h4>Design</h4>
+                        <p>Our architects and engineers create detailed designs using the latest BIM and 3D modeling technology.</p>
+                    </div>
+                    <div class="process-step-number">03</div>
+                    <div></div>
+                </div>
+                <div class="process-step reveal reveal-right">
+                    <div></div>
+                    <div class="process-step-number">04</div>
+                    <div class="process-content">
+                        <h4>Construction</h4>
+                        <p>Execution with rigorous quality control, safety protocols, and real-time progress tracking.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal reveal-left">
+                    <div class="process-content">
+                        <h4>Delivery</h4>
+                        <p>Final inspection, quality assurance, and a seamless handover with ongoing support guarantees.</p>
+                    </div>
+                    <div class="process-step-number">05</div>
+                    <div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         TESTIMONIALS
+         ============================================== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-label"><span class="eyebrow">Client Voices</span></div>
+            <h2 class="section-heading reveal reveal-up">What Our <span class="gold-text">Clients Say</span></h2>
+            <p class="section-subheading reveal reveal-up reveal-delay-1">
+                Trusted by Nigeria's most prominent organizations, government bodies, and international partners.
+            </p>
+            <div class="testimonial-carousel reveal reveal-up reveal-delay-2">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-quote">
+                                "Priziangori Global Services delivered our petroleum supply and logistics needs on time and within budget. Their professionalism and attention to safety compliance is simply outstanding. They are now our go-to partner."
+                            </p>
+                            <img class="testimonial-author-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&q=85" alt="Adebayo Ogunlesi" loading="lazy">
+                            <div class="testimonial-name">Adebayo Ogunlesi</div>
+                            <div class="testimonial-company">CEO, First Atlantic Group</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-quote">
+                                "The environmental remediation and waste management services provided by Priziangori were world-class. They brought technical expertise and genuine care for our environment to every stage of the project."
+                            </p>
+                            <img class="testimonial-author-img" src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=100&h=100&fit=crop&q=85" alt="Dr. Ngozi Emeka" loading="lazy">
+                            <div class="testimonial-name">Dr. Ngozi Emeka</div>
+                            <div class="testimonial-company">Honorable Commissioner, Rivers State</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <p class="testimonial-quote">
+                                "Working with Priziangori Global Services transformed our hospitality operations in Port Harcourt. Their integrated approach — from catering to facility management — made our property a top destination in the region."
+                            </p>
+                            <img class="testimonial-author-img" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&q=85" alt="Folusho Alakija" loading="lazy">
+                            <div class="testimonial-name">Folusho Alakija</div>
+                            <div class="testimonial-company">Managing Director, Roseworth Properties</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-dots" id="carouselDots">
+                <button class="carousel-dot active" data-index="0" aria-label="Testimonial 1"></button>
+                <button class="carousel-dot" data-index="1" aria-label="Testimonial 2"></button>
+                <button class="carousel-dot" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         TEAM
+         ============================================== -->
+    <section class="team" id="team" style="background: var(--bg-primary);">
+        <div class="container">
+            <div class="section-label"><span class="eyebrow">Leadership</span></div>
+            <h2 class="section-heading reveal reveal-up">Meet The <span class="gold-text">Leadership Team</span></h2>
+            <p class="section-subheading reveal reveal-up reveal-delay-1">
+                Our executive team brings decades of combined experience in engineering, construction, and project management.
+            </p>
+            <div class="team-grid">
+                <div class="team-card reveal reveal-up reveal-delay-1">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=450&fit=crop&q=85" alt="Engr. Oluwaseun Adebayo - CEO" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4>Engr. Oluwaseun Adebayo</h4>
+                        <p class="role">Chief Executive Officer</p>
+                        <a href="#" class="team-social" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="team-card reveal reveal-up reveal-delay-2">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=450&fit=crop&q=85" alt="Engr. Chidi Okonkwo - Operations Director" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4>Engr. Chidi Okonkwo</h4>
+                        <p class="role">Operations Director</p>
+                        <a href="#" class="team-social" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="team-card reveal reveal-up reveal-delay-3">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=450&fit=crop&q=85" alt="Engr. Amina Bello - Engineering Director" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4>Engr. Amina Bello</h4>
+                        <p class="role">Engineering Director</p>
+                        <a href="#" class="team-social" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+                <div class="team-card reveal reveal-up reveal-delay-4">
+                    <div class="team-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=400&h=450&fit=crop&q=85" alt="Engr. Tunde Balogun - Project Director" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h4>Engr. Tunde Balogun</h4>
+                        <p class="role">Project Director</p>
+                        <a href="#" class="team-social" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         CTA SECTION
+         ============================================== -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-inner">
+                <h2 class="reveal reveal-up">Ready to Partner With <span class="gold-text">Priziangori Global Services?</span></h2>
+                <p class="reveal reveal-up reveal-delay-1">
+                    Whether you need petroleum product supply, oil spill remediation, logistics support, engineering services, or hospitality solutions, our team is ready to deliver with reliability and excellence.
+                </p>
+                <div class="cta-buttons reveal reveal-up reveal-delay-2">
+                    <a href="#contact" class="btn btn-primary">Request Consultation</a>
+                    <a href="tel:+234" class="btn btn-outline">Call Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         CONTACT
+         ============================================== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info reveal reveal-left">
+                    <span class="eyebrow">Get In Touch</span>
+                    <h3>Start Your <span class="gold-text">Partnership</span></h3>
+                    <p>Our team is ready to discuss your requirements and provide expert guidance across all our service areas.</p>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">📞</div>
+                        <div class="contact-detail-text">
+                            <h5>Phone</h5>
+                            <span>+234 (….)</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">✉</div>
+                        <div class="contact-detail-text">
+                            <h5>Email</h5>
+                            <span>info@priziangori-global.com</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">📍</div>
+                        <div class="contact-detail-text">
+                            <h5>Head Office</h5>
+                            <span>Port Harcourt, Rivers State, Nigeria</span>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-detail-icon">🌐</div>
+                        <div class="contact-detail-text">
+                            <h5>Website</h5>
+                            <span>www.priziangori-globalservices.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form reveal reveal-right" id="contactForm">
+                    <form id="projectForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="+234 000 000 0000" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectType">Project Type</label>
+                                <select id="projectType" required>
+                                    <option value="">Select service area</option>
+                                    <option value="oilandgas">Oil & Gas Services</option>
+                                    <option value="environmental">Environmental & Waste Management</option>
+                                    <option value="logistics">Logistics, Haulage & Procurement</option>
+                                    <option value="engineering">Engineering & Contracting</option>
+                                    <option value="trade">Import, Export & General Trade</option>
+                                    <option value="hospitality">Hospitality & Tourism</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Description</label>
+                            <textarea id="message" placeholder="Tell us about your project, including scope, timeline, and budget expectations..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" id="submitBtn">
+                            <span class="btn-text">Send Inquiry</span>
+                            <span class="btn-spinner">Processing...</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================================
+         FOOTER
+         ============================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <a href="#" class="nav-logo">
+                        <img src="PGSL_Logo.svg" alt="PGSL Logo" style="height:44px;width:auto;display:block;">
+                    </a>
+                    <p>Building sustainable futures in energy, environment, and hospitality — headquartered in Port Harcourt, serving Nigeria and beyond.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Twitter">𝕏</a>
+                        <a href="#" aria-label="Instagram">◻</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#overview">About Us</a></li>
+                        <li><a href="#team">Leadership</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">News & Insights</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Oil & Gas Services</a></li>
+                        <li><a href="#services">Environmental & Waste</a></li>
+                        <li><a href="#services">Logistics & Haulage</a></li>
+                        <li><a href="#services">Engineering & Contracting</a></li>
+                        <li><a href="#services">Import & Export</a></li>
+                        <li><a href="#services">Hospitality & Tourism</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Industries</h4>
+                    <ul>
+                        <li><a href="#services">Oil & Gas</a></li>
+                        <li><a href="#services">Energy & Power</a></li>
+                        <li><a href="#services">Construction & Engineering</a></li>
+                        <li><a href="#services">Environmental Management</a></li>
+                        <li><a href="#services">Import / Export Trade</a></li>
+                        <li><a href="#services">Hospitality & Tourism</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-bottom: 8px;">Subscribe for industry updates and project insights.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email" aria-label="Email for newsletter">
+                        <button>Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Priziangori Global Services Limited. All rights reserved.</span>
+                <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==============================================
+         JAVASCRIPT
+         ============================================== -->
+    <script>
+        (function() {
+            'use strict';
+
+            /* ─────────────────────────────────────────────
+               DOM References
+               ───────────────────────────────────────────── */
+            const navbar = document.getElementById('navbar');
+            const navToggle = document.getElementById('navToggle');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const backToTopBtn = document.getElementById('backToTop');
+            const testimonialTrack = document.getElementById('testimonialTrack');
+            const carouselDots = document.querySelectorAll('.carousel-dot');
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+            const counters = document.querySelectorAll('.counter');
+            const allRevealEls = document.querySelectorAll('.reveal');
+
+            let currentTestimonial = 0;
+            let testimonialInterval;
+            let counterAnimationStarted = false;
+
+            /* ─────────────────────────────────────────────
+               Navigation Scroll Effect
+               ───────────────────────────────────────────── */
+            function updateNav() {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('scrolled');
+                } else {
+                    navbar.classList.remove('scrolled');
+                }
+            }
+
+            /* ─────────────────────────────────────────────
+               Mobile Menu Toggle
+               ───────────────────────────────────────────── */
+            navToggle.addEventListener('click', function() {
+                const isOpen = mobileMenu.classList.contains('active');
+                if (isOpen) {
+                    closeMobileMenu();
+                } else {
+                    openMobileMenu();
+                }
+            });
+
+            function openMobileMenu() {
+                mobileMenu.classList.add('active');
+                navToggle.classList.add('active');
+                navToggle.setAttribute('aria-expanded', 'true');
+                mobileMenu.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeMobileMenu() {
+                mobileMenu.classList.remove('active');
+                navToggle.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+                mobileMenu.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+            }
+
+            // Close mobile menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', closeMobileMenu);
+            });
+
+            /* ─────────────────────────────────────────────
+               Back to Top Button
+               ───────────────────────────────────────────── */
+            backToTopBtn.addEventListener('click', function() {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            });
+
+            /* ─────────────────────────────────────────────
+               Testimonial Carousel
+               ───────────────────────────────────────────── */
+            function goToTestimonial(index) {
+                currentTestimonial = index;
+                testimonialTrack.style.transform = `translateX(-${currentTestimonial * 100}%)`;
+                carouselDots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === currentTestimonial);
+                });
+            }
+
+            function nextTestimonial() {
+                const total = carouselDots.length;
+                currentTestimonial = (currentTestimonial + 1) % total;
+                goToTestimonial(currentTestimonial);
+            }
+
+            function startTestimonialAutoplay() {
+                testimonialInterval = setInterval(nextTestimonial, 5000);
+            }
+
+            function stopTestimonialAutoplay() {
+                clearInterval(testimonialInterval);
+            }
+
+            carouselDots.forEach(dot => {
+                dot.addEventListener('click', function() {
+                    stopTestimonialAutoplay();
+                    goToTestimonial(parseInt(this.dataset.index));
+                    startTestimonialAutoplay();
+                });
+            });
+
+            // Swipe support for testimonials
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            testimonialTrack.addEventListener('touchstart', function(e) {
+                touchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+
+            testimonialTrack.addEventListener('touchend', function(e) {
+                touchEndX = e.changedTouches[0].screenX;
+                const diff = touchStartX - touchEndX;
+                if (Math.abs(diff) > 50) {
+                    stopTestimonialAutoplay();
+                    if (diff > 0) {
+                        // Swipe left - next
+                        const total = carouselDots.length;
+                        currentTestimonial = (currentTestimonial + 1) % total;
+                    } else {
+                        // Swipe right - previous
+                        const total = carouselDots.length;
+                        currentTestimonial = (currentTestimonial - 1 + total) % total;
+                    }
+                    goToTestimonial(currentTestimonial);
+                    startTestimonialAutoplay();
+                }
+            });
+
+            startTestimonialAutoplay();
+
+            /* ─────────────────────────────────────────────
+               Project Filtering
+               ───────────────────────────────────────────── */
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Update active state
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+
+                    const filter = this.dataset.filter;
+
+                    projectCards.forEach(card => {
+                        const category = card.dataset.category;
+                        if (filter === 'all' || category === filter) {
+                            card.style.opacity = '1';
+                            card.style.transform = 'scale(1)';
+                            card.style.display = '';
+                            card.style.pointerEvents = '';
+                        } else {
+                            card.style.opacity = '0';
+                            card.style.transform = 'scale(0.95)';
+                            card.style.pointerEvents = 'none';
+                            setTimeout(() => {
+                                if (card.style.opacity === '0') {
+                                    card.style.display = 'none';
+                                }
+                            }, 300);
+                        }
+                    });
+                });
+            });
+
+            /* ─────────────────────────────────────────────
+               Counter Animation
+               ───────────────────────────────────────────── */
+            function animateCounters() {
+                if (counterAnimationStarted) return;
+                const statsSection = document.querySelector('.stats-section');
+                if (!statsSection) return;
+
+                const rect = statsSection.getBoundingClientRect();
+                const windowHeight = window.innerHeight;
+
+                if (rect.top < windowHeight * 0.75 && rect.bottom > 0) {
+                    counterAnimationStarted = true;
+                    counters.forEach(counter => {
+                        const target = parseInt(counter.dataset.target);
+                        const duration = 2000;
+                        const startTime = performance.now();
+                        const startVal = 0;
+
+                        function update(currentTime) {
+                            const elapsed = currentTime - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            // Ease-out cubic
+                            const eased = 1 - Math.pow(1 - progress, 3);
+                            const current = Math.round(startVal + (target - startVal) * eased);
+                            counter.textContent = current;
+                            if (progress < 1) {
+                                requestAnimationFrame(update);
+                            } else {
+                                counter.textContent = target;
+                            }
+                        }
+                        requestAnimationFrame(update);
+                    });
+                }
+            }
+
+            /* ─────────────────────────────────────────────
+               Scroll Reveal Animation
+               ───────────────────────────────────────────── */
+            function revealOnScroll() {
+                const windowHeight = window.innerHeight;
+                allRevealEls.forEach(el => {
+                    const rect = el.getBoundingClientRect();
+                    const revealPoint = windowHeight * 0.85;
+                    if (rect.top < revealPoint && rect.bottom > 0) {
+                        el.classList.add('revealed');
+                    }
+                });
+            }
+
+            /* ─────────────────────────────────────────────
+               Parallax Effect
+               ───────────────────────────────────────────── */
+            function parallaxEffect() {
+                const heroImage = document.querySelector('.hero-image-wrapper img');
+                if (heroImage && window.innerWidth > 768) {
+                    const scrolled = window.scrollY;
+                    const rate = scrolled * 0.08;
+                    heroImage.style.transform = `translateY(${rate}px) scale(1.04)`;
+                }
+            }
+
+            /* ─────────────────────────────────────────────
+               Combined Scroll Handler (throttled)
+               ───────────────────────────────────────────── */
+            let ticking = false;
+            function onScroll() {
+                if (!ticking) {
+                    requestAnimationFrame(() => {
+                        updateNav();
+                        animateCounters();
+                        revealOnScroll();
+                        parallaxEffect();
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            }
+
+            window.addEventListener('scroll', onScroll, { passive: true });
+
+            /* ─────────────────────────────────────────────
+               Form Submission
+               ───────────────────────────────────────────── */
+            window.handleFormSubmit = function(event) {
+                event.preventDefault();
+                const submitBtn = document.getElementById('submitBtn');
+                submitBtn.classList.add('loading');
+
+                // Simulate submission
+                setTimeout(() => {
+                    submitBtn.classList.remove('loading');
+                    submitBtn.querySelector('.btn-text').textContent = '✓ Inquiry Sent!';
+                    submitBtn.style.background = '#3ea87a';
+                    document.getElementById('projectForm').reset();
+
+                    setTimeout(() => {
+                        submitBtn.querySelector('.btn-text').textContent = 'Send Inquiry';
+                        submitBtn.style.background = '';
+                    }, 3000);
+                }, 1500);
+
+                return false;
+            };
+
+            /* ─────────────────────────────────────────────
+               Initialization
+               ───────────────────────────────────────────── */
+            function init() {
+                updateNav();
+                revealOnScroll();
+                // Trigger initial reveal for elements already in view
+                setTimeout(() => {
+                    revealOnScroll();
+                    animateCounters();
+                }, 200);
+            }
+
+            /* ─────────────────────────────────────────────
+               Smooth Scroll for all anchor links
+               ───────────────────────────────────────────── */
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    const target = document.querySelector(href);
+                    if (target) {
+                        e.preventDefault();
+                        const navHeight = navbar.offsetHeight;
+                        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            init();
+        })();
+    </script>
+</body>
+</html>
